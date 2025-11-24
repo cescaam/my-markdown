@@ -20,15 +20,15 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: 'https://github.com/cescaam/my-markdown',
+  url: 'https://cescaam.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  baseUrl: '/my-markdown/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'cescaam', // Usually your GitHub org/user name.
-  projectName: 'my-markdown.github.io', // Usually your repo name.
+  projectName: 'my-markdown', // Usually your repo name.
 
   onBrokenLinks: 'throw',
 
